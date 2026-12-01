@@ -1,7 +1,8 @@
 ---
 title: News
 # Add standard Markdown bullet items below the front matter, for example:
-# - **Jul. 2026:** A short update with an optional Markdown link.
+- **December 2026:** Our paper "Fair Allocation using Comparison Oracles" (with Tianze Wei) has been accepted to AAAI 2027!
+- **May 2026:** Eva and I got married in Hong Kong!
 # Leave the body empty to hide the entire News section on the homepage.
 _build:
   render: never
