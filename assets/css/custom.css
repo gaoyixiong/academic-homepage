@@ -251,21 +251,12 @@
 .research-entry-stack {
   display: flex;
   flex-direction: column;
+  gap: 1rem;
   width: 100%;
 }
 
 .research-entry {
   min-width: 0;
-}
-
-.research-entry + .research-entry {
-  margin-top: 1.5rem;
-  padding-top: 1.5rem;
-  border-top: 1px solid #e2e8f0;
-}
-
-.dark .research-entry + .research-entry {
-  border-top-color: #334155;
 }
 
 .research-entry-card {
