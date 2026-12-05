@@ -35,9 +35,21 @@
           decoding="async"
           fetchpriority="high">
       {{ end }}
-      <nav class="home-biography-social" aria-label="{{ $personPage.Title }} profiles">
-        {{ partial "social_links" $personPage }}
-      </nav>
+      {{ with $personPage.Params.profiles }}
+        <nav class="home-biography-social" aria-label="{{ $personPage.Title }} profiles">
+          {{ range . }}
+            {{ $label := .label | default (humanize (path.Base .icon)) }}
+            {{ $href := .url }}
+            {{ $scheme := (urls.Parse $href).Scheme }}
+            {{ if not $scheme }}{{ $href = relLangURL $href }}{{ end }}
+            <a href="{{ $href | safeURL }}" aria-label="{{ $label }}"
+              {{ if in (slice "http" "https") $scheme }}target="_blank" rel="me noopener noreferrer"{{ end }}>
+              {{ partial "functions/get_icon" (dict "name" .icon "attributes" `aria-hidden="true" focusable="false"`) }}
+              <span class="profile-tooltip" aria-hidden="true">{{ $label }}</span>
+            </a>
+          {{ end }}
+        </nav>
+      {{ end }}
     </div>
   </div>
 </main>

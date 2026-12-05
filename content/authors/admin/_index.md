@@ -34,15 +34,23 @@ organizations:
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
   - icon: envelope
+    label: Email
     url: mailto:yixiong.gao@my.cityu.edu.hk
   - icon: brands/cv
+    label: Curriculum Vitae
     url: cv_yixionggao.pdf
   - icon: brands/google-scholar
+    label: Google Scholar
     url: https://scholar.google.com/citations?user=mYseifYAAAAJ&hl=en
   - icon: academicons/dblp
+    label: DBLP
     url: https://dblp.org/pid/392/0640.html
   - icon: brands/orcid
+    label: ORCID
     url: https://orcid.org/0009-0008-8846-3873
+  - icon: feather
+    label: Blog
+    url: https://blog.yixionggao.com/
 education:
   - area: Ph.D. in Computer Science
     institution: City University of Hong Kong

@@ -1,5 +1,4 @@
 ---
-title: 'Home'
 date: 2024-07-21
 lastmod: 2026-11-05
 type: landing
