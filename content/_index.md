@@ -17,6 +17,10 @@ sections:
   - block: home-sections
     id: research
     content:
+      news_title: News
+      news: |
+        - **December 2026:** Our paper "Fair Allocation using Comparison Oracles" has been accepted to AAAI 2027.
+        - **May 2026:** Eva and I got married in Hong Kong!
       publications_title: Publications
       manuscripts_title: Manuscripts
 ---

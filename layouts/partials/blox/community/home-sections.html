@@ -3,12 +3,6 @@
 {{ $works := slice }}
 {{ $publications := slice }}
 {{ $manuscripts := slice }}
-{{ $newsPage := site.GetPage "/news" }}
-{{ $newsContent := "" }}
-
-{{ with $newsPage }}
-  {{ $newsContent = trim .RawContent " \t\r\n" }}
-{{ end }}
 
 {{ with site.GetPage "/publications" }}
   {{ $works = .Pages.ByDate.Reverse }}
@@ -25,13 +19,13 @@
 {{ end }}
 
 <div class="home-research site-content-shell">
-  {{ if $newsContent }}
+  {{ with trim ($block.content.news | default "") " \t\r\n" }}
     <section class="home-research-section home-news-section" aria-labelledby="home-news-title">
       <h2 id="home-news-title" class="site-page-title text-left font-bold tracking-tight text-slate-900 dark:text-slate-100">
-        {{ $newsPage.Title | default "News" }}
+        {{ $block.content.news_title | default "News" }}
       </h2>
       <div class="home-news-content">
-        {{ $newsPage.Content }}
+        {{ $.wcPage.RenderString (dict "display" "block") . }}
       </div>
     </section>
   {{ end }}

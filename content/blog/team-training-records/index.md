@@ -43,7 +43,7 @@ Yixiong Gao, [Zhangkai Zhao](https://zigzagk.top/), and Zanpeng Xu.
 
 </details>
 
-## OwO (Gen 2) / 杭电3队 {#owo-gen-2}
+## OwO (Gen 2) / 杭电三队 {#owo-gen-2}
 
 *2021–2022 · 45th and 46th ICPC · 7th CCPC · representing Hangzhou Dianzi University (HDU)*
 
