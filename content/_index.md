@@ -14,7 +14,7 @@ sections:
       title_zh: 高義雄
       # Note: `username` refers to the user's folder name in `content/authors/`
       username: admin
-  - block: home-research
+  - block: home-sections
     id: research
     content:
       publications_title: Publications

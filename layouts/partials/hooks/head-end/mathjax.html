@@ -1,4 +1,5 @@
-{{ $needsMathJax := or .IsHome (eq .Section "publications") (.Param "math") }}
+{{/* Pages with math: true use the theme's locally hosted KaTeX. */}}
+{{ $needsMathJax := and (not .Params.math) (or .IsHome (eq .Section "publications")) }}
 {{ if and site.Params.features.mathjax.enable $needsMathJax }}
   <script>
     window.MathJax = {

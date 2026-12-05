@@ -1,0 +1,332 @@
+.page-body:has(> .blog-page) {
+  margin-block: 0;
+}
+
+.blog-page {
+  padding-block: clamp(2rem, 5vw, 4rem);
+  color: var(--ink);
+}
+
+.blog-page a {
+  color: var(--link-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 0.055em;
+  text-underline-offset: 0.15em;
+}
+
+.blog-page a:hover {
+  color: var(--link-hover);
+}
+
+.blog-page :is(a, summary):focus-visible {
+  outline: 2px solid var(--link-ink);
+  outline-offset: 3px;
+}
+
+.blog-page .blog-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+}
+
+.blog-page h1 {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.blog-page time {
+  color: var(--muted-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.blog-page header time {
+  display: block;
+  margin-top: 0.6rem;
+}
+
+.blog-index,
+.blog-prose {
+  margin-top: 1.8rem;
+}
+
+.blog-index li {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: baseline;
+  margin-bottom: 0.8rem;
+}
+
+.blog-index a {
+  justify-self: start;
+  overflow-wrap: anywhere;
+  font-size: 1.2rem;
+}
+
+.blog-with-toc {
+  --toc-top: 0.75rem;
+}
+
+.blog-toc {
+  position: sticky;
+  top: var(--toc-top);
+  z-index: 1;
+  max-height: min(24vh, 10rem);
+  overflow: auto;
+  margin-top: 1.25rem;
+  padding-block: 0.5rem;
+  border-bottom: 1px solid var(--rule);
+  background: var(--paper);
+  color: var(--muted-ink);
+  font-size: 0.95rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.blog-toc h2 {
+  margin-bottom: 0.35rem;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.blog-toc nav > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.blog-toc li ul {
+  padding-inline-start: 1rem;
+}
+
+.blog-with-toc .blog-prose [id] {
+  scroll-margin-top: calc(var(--toc-top) + min(24vh, 10rem) + 0.75rem);
+}
+
+@media (min-width: 48rem) {
+  .blog-with-toc {
+    --toc-top: calc(min(var(--article-title-top, 3rem), 50vh) / 2);
+    --toc-width: clamp(10rem, 12vw, 13rem);
+    --toc-gap: 1.5rem;
+    /* Use the right margin first so the text can occupy the full homepage column. */
+    --outside-space: max(0px, (100vw - 100%) / 2 - 1.5rem);
+    margin-inline-end: calc(0px - min(var(--outside-space), var(--toc-width) + var(--toc-gap)));
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--toc-width);
+    grid-template-areas: "header ." "body toc";
+    gap: 1.8rem var(--toc-gap);
+  }
+
+  .blog-with-toc > header { grid-area: header; }
+  .blog-with-toc > .blog-prose {
+    grid-area: body;
+    margin-top: 0;
+  }
+
+  .blog-with-toc > .blog-prose > :first-child {
+    margin-block-start: 0;
+  }
+
+  .blog-toc {
+    grid-area: toc;
+    align-self: start;
+    max-height: calc(100vh - var(--toc-top) - 1rem);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .blog-toc nav > ul {
+    display: block;
+  }
+
+  .blog-toc li {
+    margin-top: 0.4rem;
+  }
+
+  .blog-with-toc .blog-prose [id] {
+    scroll-margin-top: 1.5rem;
+  }
+}
+
+.blog-prose {
+  font-size: 1.12rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.blog-prose :where(p, blockquote, ul, ol, figure, table, pre, .highlight, hr) {
+  margin-block: 1.1em;
+}
+
+.blog-prose :is(h1, h2, h3, h4, h5, h6) {
+  margin-block: 1.7em 0.55em;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.blog-prose h2 { font-size: 1.55em; }
+.blog-prose h3 { font-size: 1.25em; }
+
+.blog-prose ul,
+.blog-prose ol {
+  padding-inline-start: 1.6em;
+}
+
+.blog-prose ul { list-style: disc; }
+.blog-prose ol { list-style: decimal; }
+.blog-prose li > :is(ul, ol) { margin-block: 0.25em; }
+
+.blog-prose .teammate-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr));
+  gap: 0.15em 1em;
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+.blog-prose blockquote {
+  padding-inline-start: 1em;
+  border-inline-start: 2px solid var(--rule);
+}
+
+.blog-prose figure img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+.blog-prose figcaption {
+  margin-top: 0.5em;
+  color: var(--muted-ink);
+  font-size: 0.9em;
+  text-align: center;
+}
+
+.blog-prose code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.blog-prose :not(pre) > code {
+  padding: 0.12em 0.28em;
+  border-radius: 0.15rem;
+  background: var(--wash);
+  font-size: 0.86em;
+}
+
+.blog-prose pre {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.2rem;
+  background: var(--wash);
+  font-size: 0.86em;
+  line-height: 1.55;
+  white-space: pre;
+  tab-size: 4;
+}
+
+.blog-prose .highlight pre {
+  margin-block: 0;
+}
+
+/* The theme's lighter syntax colors need more contrast on the paper palette. */
+:root .blog-prose .highlight .chroma :is(.c, .ch, .cm, .c1, .cs, .go, .ln, .lnt) {
+  color: var(--muted-ink);
+}
+
+html:not(.dark) .blog-prose .highlight .chroma :is(.bp, .cp, .cpf, .gh, .gu, .w) {
+  color: var(--muted-ink);
+}
+
+html:not(.dark) .blog-prose .highlight .chroma :is([class^="m"], .il, .nb, .na, .no, .nv, .vc, .vg, .vi) {
+  color: #006666;
+}
+
+html:not(.dark) .blog-prose .highlight .chroma [class^="s"] {
+  color: var(--link-ink);
+}
+
+.blog-prose .highlight > .copy-button {
+  visibility: visible;
+  opacity: 0;
+}
+
+.blog-prose .highlight:is(:hover, :focus-within) > .copy-button {
+  opacity: 1;
+}
+
+.blog-prose table:not(.lntable) {
+  display: block;
+  max-width: 100%;
+  width: max-content;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.blog-prose :is(th, td) {
+  padding: 0.3em 0.75em;
+  border-bottom: 1px solid var(--rule);
+  text-align: start;
+}
+
+.training-table > summary {
+  width: fit-content;
+  max-width: 100%;
+  padding-block: 0.2em;
+  color: var(--link-ink);
+  cursor: pointer;
+}
+
+.training-table > summary:hover {
+  color: var(--link-hover);
+}
+
+.training-table table {
+  font-variant-numeric: tabular-nums;
+}
+
+.training-table :is(th, td) {
+  white-space: nowrap;
+}
+
+.training-table td:nth-child(2) {
+  min-width: 13rem;
+  white-space: normal;
+  overflow-wrap: normal;
+}
+
+.blog-prose :not(.katex-display) > .katex {
+  display: inline-grid;
+  max-width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: baseline;
+}
+
+.blog-prose :not(.katex-display) > .katex > .katex-html,
+.blog-prose .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 0.18em;
+}
+
+.blog-prose :not(.katex-display) > .katex > .katex-html {
+  margin-block: -0.18em;
+}
+
+.blog-prose .katex-display > .katex {
+  width: max-content;
+  min-width: 100%;
+}
+
+@media (max-width: 30rem) {
+  .blog-index li {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-bottom: 1rem;
+  }
+}

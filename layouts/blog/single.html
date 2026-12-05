@@ -1,0 +1,38 @@
+{{ define "main" }}
+  {{ $showTOC := and .Params.toc (in .TableOfContents "<a ") }}
+  <main class="blog-page site-content-shell">
+    <a class="blog-back" href="{{ .CurrentSection.RelPermalink }}"><span aria-hidden="true">← </span>{{ .CurrentSection.Title }}</a>
+    <article{{ if $showTOC }} class="blog-with-toc"{{ end }}>
+      <header>
+        <h1>{{ .Title }}</h1>
+        {{ if not .Date.IsZero }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+        {{ end }}
+      </header>
+      {{ if $showTOC }}
+        <aside class="blog-toc" aria-labelledby="blog-toc-title">
+          <h2 id="blog-toc-title">Contents</h2>
+          {{ .TableOfContents }}
+        </aside>
+      {{ end }}
+      <div class="blog-prose"{{ with .Params.content_language }} lang="{{ . }}"{{ end }}>
+        {{ .Content }}
+      </div>
+    </article>
+  </main>
+  {{ if $showTOC }}
+    <script>
+      {
+        const article = document.querySelector('.blog-with-toc');
+        const title = article.querySelector('h1');
+        // Keep the title's original position even when opening a heading link.
+        const observer = new ResizeObserver(() => {
+          const top = title.getBoundingClientRect().top + window.scrollY;
+          article.style.setProperty('--article-title-top', top + 'px');
+        });
+        observer.observe(title);
+        observer.observe(article.closest('main'));
+      }
+    </script>
+  {{ end }}
+{{ end }}

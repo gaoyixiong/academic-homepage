@@ -50,7 +50,7 @@ profiles:
     url: https://orcid.org/0009-0008-8846-3873
   - icon: feather
     label: Blog
-    url: https://blog.yixionggao.com/
+    url: /blog/
 education:
   - area: Ph.D. in Computer Science
     institution: City University of Hong Kong

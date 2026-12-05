@@ -1,0 +1,5 @@
+{{ if eq .Section "blog" }}
+  {{ with resources.Get "css/blog.css" | minify | fingerprint "sha256" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">
+  {{ end }}
+{{ end }}
