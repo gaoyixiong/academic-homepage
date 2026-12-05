@@ -7,7 +7,7 @@ _build:
   list: never
 ---
 
-I started competing in high school and won bronze at the 2019 Asia-Pacific Informatics Olympiad. At Hangzhou Dianzi University, I was the team leader (2020–2023) and a student coach (2022–2023). At City University of Hong Kong, I led the team (2023–2025) and continue to serve as a student coach (2023–present). As a contestant, I won five ICPC regional gold medals and three CCPC gold medals. I’ve collected [my teams’ contest results and training logs](/blog/team-training-records/) in one post.
+I started competing in high school and won bronze at the 2019 Asia-Pacific Informatics Olympiad. At Hangzhou Dianzi University, I was the team leader (2020–2023) and a student coach (2022–2023). At City University of Hong Kong, I led the team (2023–2025) and continue to serve as a student coach (2023–present). As a contestant, I won five ICPC regional gold medals and three CCPC gold medals. See [my contest and training records](/blog/team-training-records/) for more.
 
 I founded [eps.ac](https://eps.ac/), a problem-setting group. I serve as chief judge for several contests and am a member of the [Universal Cup](https://ucup.ac/) Organizing Committee. You can also find me (and almost all the problems I’ve set) on [Codeforces](https://codeforces.com/profile/Yixiong) and [QOJ](https://qoj.ac/user/profile/SGColin).
 

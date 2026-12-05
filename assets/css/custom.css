@@ -75,6 +75,7 @@
 .home-research .competitive-programming-content a,
 .home-research .home-news-content a,
 .home-research .research-entry-summary a,
+.home-research .research-entry-abstract-text a,
 .home-research .research-entry-title-link,
 .not-found a {
   color: var(--link-ink);
@@ -91,6 +92,7 @@
 
 .home-biography a:focus-visible,
 .home-research a:focus-visible,
+.research-entry-abstract > summary:focus-visible,
 .not-found a:focus-visible {
   outline: 2px solid var(--link-ink);
   outline-offset: 3px;
@@ -235,6 +237,7 @@
 .home-research .competitive-programming-content,
 .home-news-content,
 .research-entry-summary,
+.research-entry-abstract-text,
 .not-found p {
   color: var(--ink);
   font-size: 1.1rem;
@@ -349,14 +352,64 @@
 }
 
 .research-entry-links {
+  margin-top: 1rem;
+}
+
+.research-entry-links:has(> details + a) {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-top: 1rem;
+  column-gap: 0.5rem;
+}
+
+.research-entry-links:not(:has(> details)) > a:not(:last-child) {
+  margin-inline-end: 0.25rem;
+}
+
+.research-entry-abstract {
+  display: inline;
+}
+
+/* Keep the controls together and place the expanded text below the last row. */
+.research-entry-abstract:has(+ a) {
+  display: contents;
+}
+
+.research-entry-abstract:has(+ a)::details-content {
+  flex-basis: 100%;
+  order: 1;
+}
+
+.research-entry-abstract:not([open])::details-content {
+  display: none;
+}
+
+.research-entry-abstract > summary {
+  cursor: pointer;
+}
+
+.research-entry-abstract > summary::-webkit-details-marker {
+  display: none;
+}
+
+.research-entry-abstract[open] > summary {
+  border-color: var(--link-ink);
+}
+
+.research-entry-abstract-text {
+  margin-top: 0.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--rule);
+  border-radius: 0.15rem;
+}
+
+.research-entry-abstract-text p + p {
+  margin-top: 0.75em;
 }
 
 .research-entry-link {
   display: inline-flex;
+  vertical-align: middle;
+  margin-block-end: 0.25rem;
   min-height: 2rem;
   align-items: center;
   justify-content: center;

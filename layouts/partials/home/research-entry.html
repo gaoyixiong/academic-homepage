@@ -29,9 +29,17 @@
       </div>
     {{ end }}
 
-    {{ with $item.Params.links }}
-      <nav class="research-entry-links" aria-label="{{ $item.Title }} resources">
-        {{ range $link := . }}
+    {{ if or $item.Params.links $item.Params.abstract }}
+      <div class="research-entry-links" role="group" aria-label="{{ $item.Title }} resources">
+        {{ with $item.Params.abstract }}
+          <details class="research-entry-abstract">
+            <summary class="research-entry-link">Abstract</summary>
+            <div class="research-entry-abstract-text">
+              {{ $item.RenderString (dict "display" "block") . }}
+            </div>
+          </details>
+        {{ end }}
+        {{ range $link := $item.Params.links }}
           {{ $href := $link.url | default "" }}
           {{ with $link.resource }}
             {{ with $item.Resources.GetMatch . }}
@@ -48,7 +56,7 @@
             </a>
           {{ end }}
         {{ end }}
-      </nav>
+      </div>
     {{ end }}
   </div>
 
