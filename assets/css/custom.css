@@ -342,12 +342,10 @@
   font-size: 0.8125rem;
   font-weight: 500;
   line-height: 1.25rem;
-  text-decoration: underline;
-  text-decoration-color: rgb(var(--color-primary-300) / 1);
+  text-decoration: none;
   transition:
     border-color 140ms ease,
-    color 140ms ease,
-    text-decoration-color 140ms ease;
+    color 140ms ease;
 }
 
 .research-entry-link:hover,
@@ -355,7 +353,6 @@
   border-color: #93c5fd;
   background: transparent;
   color: rgb(var(--color-primary-600) / 1);
-  text-decoration: none;
 }
 
 .research-entry-link:focus-visible,
@@ -370,7 +367,6 @@
   border-color: #52525b;
   background: transparent;
   color: #ffffff;
-  text-decoration-color: rgb(var(--color-neutral-500) / 1);
 }
 
 .dark .research-entry-link:hover {
