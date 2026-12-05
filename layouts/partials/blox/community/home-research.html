@@ -15,6 +15,7 @@
 {{ end }}
 
 {{ range $works }}
+  {{ if .Params.hide_from_homepage }}{{ continue }}{{ end }}
   {{ $status := lower (.Params.publication_status | default "published") }}
   {{ if eq $status "manuscript" }}
     {{ $manuscripts = $manuscripts | append . }}
@@ -53,21 +54,28 @@
     {{ end }}
   </section>
 
-  <section class="home-research-section" aria-labelledby="home-manuscripts-title">
-    <h2 id="home-manuscripts-title" class="site-page-title text-left font-bold tracking-tight text-slate-900 dark:text-slate-100">
-      {{ $block.content.manuscripts_title | default "Manuscripts" }}
-    </h2>
+  {{ with $manuscripts }}
+    <section class="home-research-section" aria-labelledby="home-manuscripts-title">
+      <h2 id="home-manuscripts-title" class="site-page-title text-left font-bold tracking-tight text-slate-900 dark:text-slate-100">
+        {{ $block.content.manuscripts_title | default "Manuscripts" }}
+      </h2>
 
-    {{ if gt (len $manuscripts) 0 }}
       <div class="home-research-list">
         <div class="research-entry-stack">
-        {{ range $index, $item := $manuscripts }}
-          {{ partial "home/research-entry.html" $item }}
-        {{ end }}
+          {{ range . }}
+            {{ partial "home/research-entry.html" . }}
+          {{ end }}
         </div>
       </div>
-    {{ else }}
-      <p class="home-research-empty">No manuscripts listed yet.</p>
-    {{ end }}
-  </section>
+    </section>
+  {{ end }}
+
+  {{ with site.GetPage "/competitive-programming" }}
+    <section class="home-research-section" aria-labelledby="competitive-programming">
+      <h2 id="competitive-programming" class="site-page-title font-bold">{{ .Title }}</h2>
+      <div class="competitive-programming-content prose prose-slate dark:prose-invert">
+        {{ .Content }}
+      </div>
+    </section>
+  {{ end }}
 </div>

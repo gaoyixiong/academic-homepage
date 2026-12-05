@@ -15,7 +15,8 @@
   <div class="home-biography-grid">
     <div class="home-biography-copy">
       <h1 class="home-biography-title font-bold tracking-tight text-zinc-800 dark:text-zinc-100">
-        {{ with ($block.content.title | emojify | $page.RenderString) | default $personPage.Title }}{{ . }}{{ end }}
+        <span>{{ ($block.content.title | default $personPage.Title) | emojify | $page.RenderString }}</span>
+        {{ with $block.content.title_zh }}<span class="home-biography-chinese-name" lang="zh-Hant">{{ . }}</span>{{ end }}
       </h1>
       <div class="home-biography-text prose prose-slate dark:prose-invert">
         {{ with ($block.content.text | emojify | $page.RenderString) | default $personPage.Content }}{{ . }}{{ end }}

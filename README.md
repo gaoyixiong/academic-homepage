@@ -1,35 +1,22 @@
-# Yixiong Gao's Academic Homepage
+# Yixiong Gao’s academic homepage
 
-Source for [yixionggao.com](https://yixionggao.com/), built with Hugo and Hugo Blox Builder.
+Source for [yixionggao.com](https://yixionggao.com/). The site uses Hugo Extended 0.129.0 and Hugo Blox. Netlify builds the site using `netlify.toml`.
 
-## Build
+## Local preview and build
 
-Install Hugo Extended 0.129.0 and Go, then preview the site locally.
+Install Hugo Extended 0.129.0 and Go, then run `hugo server` from the project root. Open the local URL printed by Hugo. To check the error page, append a path such as `/missing/page/` to that URL.
 
-```bash
-hugo server
-```
+Run `hugo --minify --environment production` to build the site into `public/`. Use an empty output directory when checking for removed pages.
 
-For a production build, clear the generated `public/` directory so files removed from the source also disappear from the published site.
+## Editing the site
 
-```bash
-rm -rf public && hugo --gc --minify --environment production
-```
+- Edit the biography and profile links in `content/authors/admin/_index.md`, the English and Chinese display names in `content/_index.md`, and news items in `content/news.md`.
+- Each paper has its own folder in `content/publications/`. Put its metadata in `index.md` and slides alongside it. Set `publication_status: manuscript` for a manuscript. Set `hide_from_homepage: true` to hide an entry. The Manuscripts heading appears when at least one manuscript is visible.
+- Edit contest results and problem-setting credits in `content/competitive-programming.md`. Certificates stay in `content/competitive-programming/` so existing links keep working.
+- The homepage and 404 page share `assets/css/custom.css`. Templates are in `layouts/`, and the locally hosted Latin Modern fonts and license are in `static/fonts/latin-modern/`.
 
-## Publish
+## Copying the source into an existing repository
 
-The GitHub repository holds the source. Netlify uses `netlify.toml` to build it and serves `public/` at [yixionggao.com](https://yixionggao.com/).
+Replace the matching site directories in the destination with the copies of `assets/`, `config/`, `content/`, `layouts/`, and `static/` from this version. Replacing these directories also removes retired templates and styles from the old version.
 
-This folder contains the website source. To publish with GitHub Desktop, select your existing homepage repository and update its `main` branch, then open its local folder.
-
-1. Keep the checkout's `.git/` directory and replace the rest of its contents.
-2. Copy the four directories `assets/`, `config/`, `content/`, and `layouts/`, plus `.gitignore`, `README.md`, `go.mod`, `go.sum`, and `netlify.toml` into its root.
-3. In GitHub Desktop, review the additions, edits, and deletions together. Include the removal of old files, commit to `main`, then click `Push origin`.
-
-## Content
-
-- `content/` contains the biography, CV, research entries, slides, and competitive programming page with its certificates. Add an entry to `content/news.md` to show the News section on the homepage.
-- `layouts/` and `assets/` contain the site templates, styles, scripts, and icon.
-- `config/`, `go.mod`, and `go.sum` configure Hugo and pin the public theme dependencies.
-
-Math typesetting for research content uses MathJax.
+Copy `.gitignore`, `README.md`, `go.mod`, `go.sum`, and `netlify.toml` to the repository root. Keep the destination’s own `.git/` and any repository-specific workflows. The generated `public/` and `resources/` directories can be recreated by Hugo.

@@ -33,6 +33,8 @@ organizations:
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
 profiles:
+  - icon: envelope
+    url: mailto:yixiong.gao@my.cityu.edu.hk
   - icon: brands/cv
     url: cv_yixionggao.pdf
   - icon: brands/google-scholar
@@ -46,7 +48,7 @@ education:
     institution: City University of Hong Kong
     date_start: 2024-09-01
     date_end: 2028-06-27
-  - area: B.Eng. in Computer Science and Technology
+  - area: B.Eng. (Hons) in Computer Science and Technology
     institution: Hangzhou Dianzi University
     date_start: 2020-09-01
     date_end: 2024-06-27
@@ -55,8 +57,8 @@ education:
 
 ---
 
-I am currently a third-year Ph.D. student in the [Department of Computer Science](https://www.cs.cityu.edu.hk/) at [City University of Hong Kong](https://www.cityu.edu.hk/), supervised by [Prof. Minming Li](https://www.cs.cityu.edu.hk/~minmli/). Prior to this, I received my B.Eng. in Computer Science and Technology from [Hangzhou Dianzi University](https://www.hdu.edu.cn/main.htm).
+I am currently a third-year Ph.D. student in the [Department of Computer Science](https://www.cs.cityu.edu.hk/) at [City University of Hong Kong](https://www.cityu.edu.hk/), supervised by [Prof. Minming Li](https://www.cs.cityu.edu.hk/~minmli/). I received my B.Eng. (Hons) in Computer Science and Technology from [Hangzhou Dianzi University](https://www.hdu.edu.cn/main.htm).
 
 My research interests lie broadly in theoretical computer science, with a current focus on scheduling problems and comparison-oracle methods in combinatorial optimization and computational social choice.
 
-I am also actively involved in [competitive programming](/competitive-programming/), with a recent focus on problem setting and contest organization.
+I am also actively involved in [competitive programming](#competitive-programming), with a recent focus on problem setting and contest organization.

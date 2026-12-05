@@ -14,5 +14,4 @@ links:
     resource: MAPSP2026.pdf
 tags:
   - ISAAC
-_build: { render: never, list: local, publishResources: false }
 ---

@@ -8,5 +8,5 @@ _build:
   publishResources: false
 ---
 
-- **December 2026:** Our paper "Fair Allocation using Comparison Oracles" has been accepted to AAAI 2027!
+- **December 2026:** Our paper "Fair Allocation using Comparison Oracles" has been accepted to AAAI 2027.
 - **May 2026:** Eva and I got married in Hong Kong!

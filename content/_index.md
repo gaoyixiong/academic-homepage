@@ -11,7 +11,8 @@ design:
 sections:
   - block: resume-biography-2
     content:
-      title: 高义雄 · Yixiong Gao (Colin)
+      title: Yixiong Gao (Colin)
+      title_zh: 高義雄
       # Note: `username` refers to the user's folder name in `content/authors/`
       username: admin
   - block: home-research

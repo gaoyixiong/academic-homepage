@@ -1,0 +1,8 @@
+{{/* Retire the old appearance choice before Hugo Blox sets the initial theme. */}}
+<script>
+  try {
+    localStorage.removeItem('wc-color-theme');
+  } catch {
+    // Storage may be unavailable in private browsing.
+  }
+</script>
