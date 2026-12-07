@@ -1,0 +1,10 @@
+{{ with trim (.text | default "") " \t\r\n" }}
+  <section id="{{ $.id }}" class="home-research-section" aria-labelledby="home-{{ $.id }}-title">
+    <h2 id="home-{{ $.id }}-title" class="site-page-title text-left font-bold tracking-tight text-slate-900 dark:text-slate-100">
+      {{ $.title }}
+    </h2>
+    <div class="home-section-text">
+      {{ $.page.RenderString (dict "display" "block") . }}
+    </div>
+  </section>
+{{ end }}

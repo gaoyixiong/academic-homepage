@@ -274,6 +274,22 @@ html:not(.dark) .blog-prose .highlight .chroma [class^="s"] {
   text-align: start;
 }
 
+.star-rating {
+  white-space: nowrap;
+}
+
+.star-rating .half-star {
+  display: inline-block;
+  position: relative;
+}
+
+.star-rating .half-star::before {
+  content: "★";
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 50% 0 0);
+}
+
 .training-table > summary {
   width: fit-content;
   max-width: 100%;

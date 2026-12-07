@@ -1,6 +1,6 @@
 ---
 date: 2024-07-21
-lastmod: 2026-11-05
+lastmod: 2026-12-08
 type: landing
 
 design:
@@ -20,7 +20,12 @@ sections:
       news_title: News
       news: |
         - **December 2026:** Our paper "Fair Allocation using Comparison Oracles" has been accepted to AAAI 2027.
-        - **May 2026:** Eva and I got married in Hong Kong!
+        - **May 2026:** Eva and I got married in Hong Kong! ([Wedding photo](/news/wedding.jpg))
       publications_title: Publications
       manuscripts_title: Manuscripts
+      competitive_programming_title: Competitive Programming
+      competitive_programming: |
+        I started competing in high school and won bronze at the 2019 Asia-Pacific Informatics Olympiad. At Hangzhou Dianzi University, I was the team leader (2020–2023) and a student coach (2022–2023). At City University of Hong Kong, I led the team (2023–2025) and continue to serve as a student coach (2023–present). As a contestant, I won five ICPC regional gold medals and three CCPC gold medals. Read more about [my programming contest days](/blog/team-training-records/).
+
+        I founded [eps.ac](https://eps.ac/), a problem-setting group. I serve as chief judge for several contests and am a member of the [Universal Cup](https://ucup.ac/) Organizing Committee. You can also find me on [Codeforces](https://codeforces.com/profile/Yixiong) and [QOJ](https://qoj.ac/user/profile/SGColin), or browse [my problem-setting collection](/blog/problem-setting/).
 ---

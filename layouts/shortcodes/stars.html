@@ -1,0 +1,3 @@
+{{- $rating := .Get 0 -}}
+{{- $whole := int (float $rating) -}}
+<span class="star-rating" role="img" aria-label="{{ $rating }} {{ if eq (float $rating) 1.0 }}star{{ else }}stars{{ end }}">{{ strings.Repeat $whole "★" }}{{ if hasSuffix (string $rating) ".5" }}<span class="half-star">☆</span>{{ end }}</span>

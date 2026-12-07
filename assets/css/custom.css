@@ -72,8 +72,7 @@
 }
 
 .page-body .home-biography-text a,
-.home-research .competitive-programming-content a,
-.home-research .home-news-content a,
+.home-research .home-section-text a,
 .home-research .research-entry-summary a,
 .home-research .research-entry-abstract-text a,
 .home-research .research-entry-title-link,
@@ -234,8 +233,7 @@
 }
 
 .page-body .home-biography-text,
-.home-research .competitive-programming-content,
-.home-news-content,
+.home-section-text,
 .research-entry-summary,
 .research-entry-abstract-text,
 .not-found p {
@@ -267,20 +265,23 @@
   letter-spacing: -0.025em;
 }
 
-.home-news-content,
+.home-section-text,
 .home-research-list,
-.home-research-empty,
-.competitive-programming-content {
+.home-research-empty {
   margin-top: 2rem;
 }
 
-.home-news-content ul {
+.home-section-text p + p {
+  margin-top: 1rem;
+}
+
+.home-section-text ul {
   margin: 0;
   padding-left: 1.25rem;
   list-style: disc;
 }
 
-.home-news-content li + li {
+.home-section-text li + li {
   margin-top: 0.5rem;
 }
 
@@ -445,49 +446,6 @@
   padding-block: 0.2rem;
 }
 
-/* Competitive programming */
-.competitive-programming-content {
-  max-width: none;
-}
-
-.competitive-programming-content > p {
-  margin: 0;
-}
-
-.competitive-programming-content > p + p {
-  margin-top: 1rem;
-}
-
-.competitive-programming-column {
-  min-width: 0;
-  margin-top: 2rem;
-}
-
-.competitive-programming-column > h3:first-child {
-  margin-top: 0;
-  color: var(--ink);
-  font-size: 1.5rem;
-  font-weight: 650;
-  line-height: 2rem;
-}
-
-.competitive-programming-column ul {
-  padding-inline-start: 0.9em;
-}
-
-.competitive-programming-column li {
-  padding-inline-start: 0;
-}
-
-.competitive-programming-column li > em:first-child {
-  display: inline-block;
-  min-width: 4.5em;
-  margin-inline-end: 0.25em;
-  color: var(--muted-ink);
-  font-size: 0.88em;
-  white-space: nowrap;
-}
-
 @media (min-width: 640px) {
   .page-footer > footer {
     margin-top: 3rem;
@@ -571,17 +529,4 @@
     grid-row: 2;
   }
 
-  .competitive-programming-content {
-    display: grid;
-    grid-template-columns: minmax(0, 0.48fr) minmax(0, 0.52fr);
-    column-gap: 2rem;
-  }
-
-  .competitive-programming-content > :not(.competitive-programming-column) {
-    grid-column: 1 / -1;
-  }
-
-  .competitive-programming-content > p {
-    letter-spacing: -0.01em;
-  }
 }

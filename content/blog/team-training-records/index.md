@@ -1,11 +1,12 @@
 ---
-title: Competitive Programming Training Records
-date: 2026-12-05T00:00:00+08:00
+title: My Programming Contest Days
+date: 2026-06-16T00:00:00+08:00
+lastmod: 2026-12-08T00:00:00+08:00
 toc: false
 categories: [Summary, Training]
 ---
 
-This post covers all my team contests from the start of university until I retired from competitive programming, along with most of the training sessions I can remember.
+This post covers all my team contests from the start of university until I retired from competitive programming, along with most of the training sessions I can remember. Certificates for [selected awards](#awards) are listed at the end.
 
 To everyone I’ve ever teamed up with, thank you. Some of the happiest times of my life have come from the simple joy of solving problems together through countless practice sessions and contests.
 
@@ -318,3 +319,34 @@ Yixiong Gao, Yaoyu Pan, and Xiao Yang.
 | 20 Jun 2026 | 4th UCup. Stage 26: Grand Prix of Guangdong | 33 | 5 / 13 |
 
 </details>
+
+## Awards
+
+### International Collegiate Programming Contest
+
+- *Dec. 2024*, [Silver in the 49th ICPC Asia East Continent Final Contest](certificates/icpc-49-ecfinal.pdf "View award certificate")
+- *Nov. 2024*, [Gold in the 49th ICPC Asia Hangzhou Regional Contest](certificates/icpc-49-hangzhou.pdf "View award certificate")
+- *Jan. 2024*, [Silver in the 48th ICPC Asia East Continent Final Contest](certificates/icpc-48-ecfinal.pdf "View award certificate")
+- *Dec. 2023*, [Gold in the 48th ICPC Asia Hangzhou Regional Contest](certificates/icpc-48-hangzhou.pdf "View award certificate")
+- *Mar. 2023*, [Silver in the 47th ICPC Asia East Continent Final Contest](certificates/icpc-47-ecfinal.pdf "View award certificate")
+- *Dec. 2022*, [Gold in the 47th ICPC Asia Nanjing Regional Contest](certificates/icpc-47-nanjing.pdf "View award certificate")
+- *Nov. 2022*, [Gold in the 47th ICPC Asia Hefei Regional Contest](certificates/icpc-47-hefei.pdf "View award certificate")
+- *Dec. 2020*, [Gold in the 45th ICPC Asia Jinan Regional Contest](certificates/icpc-45-jinan.pdf "View award certificate")
+
+### China Collegiate Programming Contest
+
+- *Nov. 2023*, [Gold in the 9th CCPC Harbin Site](certificates/ccpc-9-harbin.jpg "View award certificate")
+- *Nov. 2022*, [Gold in the 8th CCPC Guangzhou Site](certificates/ccpc-8-guangzhou.jpg "View award certificate")
+- *Nov. 2022*, [Gold in the 8th CCPC Weihai Site](certificates/ccpc-8-weihai.jpg "View award certificate")
+
+### Other Contests
+
+- *Oct. 2025*, [Gold in the 2025 CCF Collegiate Computer Systems & Programming Contest (CCSP)](certificates/ccsp-25.pdf "View award certificate")
+- *Apr. 2025*, [Runner-up in Track B of The GBA International Programming Contest](certificates/GBAIPC-25.pdf "View award certificate")
+- *Oct. 2024*, [Hong Kong Championship in the IEEEXtreme 18.0 Programming Competition](certificates/IEEEXTREME18.0.pdf "View award certificate")
+- *Oct. 2024*, [Gold in the 2024 CCF Collegiate Computer Systems & Programming Contest (CCSP)](certificates/ccsp-24.pdf "View award certificate")
+- *Jun. 2024*, [2nd Place in the ACM-HK Programming Contest 2024](certificates/acmhk-2024.pdf "View award certificate")
+- *Oct. 2023*, [Hong Kong Championship in the IEEEXtreme 17.0 Programming Competition](certificates/IEEEXTREME17.0.pdf "View award certificate")
+- *Apr. 2023*, [Gold in the 20th Zhejiang Provincial Collegiate Programming Contest (ZJCPC 2023)](certificates/ZJCPC-20.pdf "View award certificate")
+- *Apr. 2022*, [Gold in the 19th Zhejiang Provincial Collegiate Programming Contest (ZJCPC 2022)](certificates/ZJCPC-19.jpeg "View award certificate")
+- *Apr. 2021*, [Gold in the 18th Zhejiang Provincial Collegiate Programming Contest (ZJCPC 2021)](certificates/ZJCPC-18.jpg "View award certificate")

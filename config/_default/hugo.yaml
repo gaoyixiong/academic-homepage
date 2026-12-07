@@ -17,7 +17,7 @@ sitemap:
   _merge: deep
 
 outputs:
-  home: [HTML, RSS, headers, redirects]
+  home: [HTML, RSS, headers]
   section: [HTML, RSS]
 enableRobotsTXT: true
 disableAliases: true
