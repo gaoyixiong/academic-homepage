@@ -11,7 +11,6 @@ This is a list of the contests where I’ve served as chief judge, followed by s
 
 ### International Collegiate Programming Contest
 
-- *Apr. 2026*, [The 2026 ICPC China Shenzhen National Invitational Programming Contest](https://qoj.ac/contest/3588)
 - *Sep. 2024*, [The 49th ICPC Asia East Continent Online Contest (II)](https://qoj.ac/contest/1799)
 - *Sep. 2023*, [The 48th ICPC Asia East Continent Online Contest (I)](https://qoj.ac/contest/1485)
 
