@@ -320,7 +320,7 @@ Yixiong Gao, Yaoyu Pan, and Xiao Yang.
 
 </details>
 
-## Awards
+## Selected Awards
 
 ### International Collegiate Programming Contest
 
