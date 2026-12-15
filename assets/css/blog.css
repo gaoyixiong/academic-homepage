@@ -65,11 +65,8 @@
   font-size: 1.2rem;
 }
 
-.blog-with-toc {
-  --toc-top: 0.75rem;
-}
-
 .blog-toc {
+  display: none;
   position: sticky;
   top: var(--toc-top);
   z-index: 1;
@@ -102,7 +99,7 @@
 }
 
 .blog-with-toc .blog-prose [id] {
-  scroll-margin-top: calc(var(--toc-top) + min(24vh, 10rem) + 0.75rem);
+  scroll-margin-top: 1.5rem;
 }
 
 @media (min-width: 48rem) {
@@ -130,6 +127,7 @@
   }
 
   .blog-toc {
+    display: block;
     grid-area: toc;
     align-self: start;
     max-height: calc(100vh - var(--toc-top) - 1rem);
@@ -144,10 +142,6 @@
 
   .blog-toc li {
     margin-top: 0.4rem;
-  }
-
-  .blog-with-toc .blog-prose [id] {
-    scroll-margin-top: 1.5rem;
   }
 }
 
