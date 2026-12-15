@@ -20,6 +20,7 @@ sections:
       news_title: News
       news: |
         - **December 2026:** Our paper "Fair Allocation using Comparison Oracles" has been accepted to AAAI 2027.
+        - **November 2026:** I received the 2025/26 Student Outstanding Service Award from the College of Computing at CityUHK for my contributions to competitive programming community.
         - **May 2026:** Eva and I got married in Hong Kong! ([Wedding photo](/news/wedding.jpg))
       publications_title: Publications
       manuscripts_title: Manuscripts
