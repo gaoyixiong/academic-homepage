@@ -31,6 +31,7 @@
   --rule: #aaa;
   --wash: #f3f3f3;
   --paper-serif: "Latin Modern Roman", "Songti SC", "Noto Serif CJK SC", SimSun, Georgia, serif;
+  font-size: 93.75%;
   background-color: var(--paper);
   color-scheme: light dark;
 }
@@ -480,11 +481,9 @@
   .not-found {
     padding-top: 2rem;
   }
-}
 
-@media (min-width: 701px) {
-  html {
-    font-size: 93.75%;
+  .home-biography-media {
+    max-width: 16rem;
   }
 }
 
