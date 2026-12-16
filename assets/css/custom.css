@@ -55,6 +55,19 @@
   font-family: var(--paper-serif);
 }
 
+.home-biography-text,
+.home-section-text,
+.research-entry-summary,
+.research-entry-abstract-text,
+.blog-prose :where(p, li, td, figcaption) {
+  -webkit-text-stroke-width: 0.2px;
+}
+
+.blog-prose :where(code, .katex),
+.home-research mjx-container {
+  -webkit-text-stroke-width: 0;
+}
+
 .site-content-shell {
   box-sizing: border-box;
   width: 100%;
