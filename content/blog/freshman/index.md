@@ -10,7 +10,7 @@ math: true
 ---
 
 > **Author’s Note**\
-> *I wrote this in July 2021, the summer after my freshman year. Reading it again years later, I’m struck by how young I sound and how some of my views have changed. I’ve kept that voice here as a reminder of that time in my life.*
+> *I wrote this in July 2021, the summer after my freshman year. Reading it years later, I’m struck by how young I sound and how some of my views have changed. I’ve kept that voice as a reminder of that time in my life.*
 
 今天是 2021 年 7 月 8 日，星期四。
 
