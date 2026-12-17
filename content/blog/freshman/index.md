@@ -9,6 +9,9 @@ content_language: zh-Hans
 math: true
 ---
 
+> **Author’s Note**\
+> *I wrote this in July 2021, the summer after my freshman year. Reading it again years later, I’m struck by how young I sound and how some of my views have changed. I’ve kept that voice here as a reminder of that time in my life.*
+
 今天是 2021 年 7 月 8 日，星期四。
 
 一年前的今天，高考最后一门刚刚考完。走出考场，回到自己的教室，拿手机，搬行李，告别。离开学校的时候，碰到了还在梳理交通的竞赛教练，问我考的怎么样，然后约了后天要给高一的学弟们上课。
@@ -45,7 +48,7 @@ math: true
 
 录取的结果是数学系，高考分数达到了卓越学院二次选拔的报名分数线，报了卓越学院的招生考试。
 
-之后的假期写了几个板子，打了几场 CF 恢复一点水平，参加了 HDU 的几场内部训练，搬了一套题恰烂钱。
+之后的假期写了几个板子，打了几场 CF 恢复一点水平，参加了 HDU 的几场内部训练。
 
 开学之前和岳老师吃了个饭（竟然还赶上了他生日）， 让我重心不要全部放到竞赛上，要给自己留个后路。
 

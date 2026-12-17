@@ -7,6 +7,9 @@ draft: false
 content_language: zh-Hans
 ---
 
+> **Author’s Note**\
+> *I wrote this in July 2022, the summer after my sophomore year. Reading it again years later, I’m struck by how young I sound and how some of my views have changed. I’ve kept that voice here as a reminder of that time in my life.*
+
 今天是 2022 年 7 月 6 日，星期三。
 
 两年前的今天，高考的前夜。担心感冒不敢开空调，燥热地躺在床上，辗转反侧。
