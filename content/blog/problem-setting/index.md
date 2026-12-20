@@ -47,8 +47,9 @@ You can browse almost all the problems I’ve set on [QOJ](https://qoj.ac/user/p
 | --- | --- | --- | --- |
 | 1 | [Love Choice](https://qoj.ac/problem/20282) | {{< stars 3 >}} | [The 6th Guangxi Collegiate Programming Contest](https://qoj.ac/contest/4119)<br>[OCPC 2026 Winter, Colin and His Friends Contest](https://codeforces.com/gym/106688) |
 | 2 | [Growing Prefix Span](https://qoj.ac/problem/20721) | {{< stars 4.5 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128)<br>[5th Universal Cup, Stage 2: Grand Prix of EPS](https://qoj.ac/contest/4207) |
-| 3 | [Guess the Graph](https://qoj.ac/problem/22880) | {{< stars 3 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
-| 4 | [Subset Sums](https://qoj.ac/problem/22881) | {{< stars 2 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
+| 3 | [Hidden Permutation](https://qoj.ac/problem/20722) |{{< stars 1 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128) |
+| 4 | [Guess the Graph](https://qoj.ac/problem/22880) | {{< stars 3 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
+| 5 | [Subset Sums](https://qoj.ac/problem/22881) | {{< stars 2 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
 
 <!-- Candidate rows. Add the next index and a star rating when moving a row into the table.
 | | [又是环状线](https://qoj.ac/problem/23631) | | 2026 CCPC Women’s Division |
