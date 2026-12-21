@@ -6,7 +6,7 @@ toc: false
 categories: [Summary, Training]
 ---
 
-This post covers all my team contests from the start of university until I retired from competitive programming, along with most of the training sessions I can remember. Certificates for [selected awards](#awards) are listed at the end.
+This post covers all my team contests from the start of university until I retired from competitive programming, along with most of the training sessions I can remember. Certificates for [selected awards](#selected-awards) are listed at the end.
 
 To everyone I’ve ever teamed up with, thank you. Some of the happiest times of my life have come from the simple joy of solving problems together through countless practice sessions and contests.
 
@@ -39,8 +39,8 @@ Yixiong Gao, [Zhangkai Zhao](https://zigzagk.top/), and Zanpeng Xu.
 | Date | Contest | Rank | Solved | Award |
 | --- | --- | ---: | ---: | --- |
 | 21 Nov 2020 | 2020 CCPC Henan Provincial Contest (Observer) | 2 / 222 | 8 / 12 | — |
-| 27 Dec 2020 | 2020 ICPC Asia Jinan Regional | 28 / 496 | 6 / 13 | Gold Medal |
-| 17 Apr 2021 | 18th Zhejiang Provincial Collegiate Programming Contest | 15 / 380 | 8 / 13 | Gold Medal |
+| 27 Dec 2020 | 2020 ICPC Asia Jinan Regional | 28 / 496 | 6 / 13 | [Gold Medal](certificates/icpc-45-jinan.pdf "View award certificate") |
+| 17 Apr 2021 | 18th Zhejiang Provincial Collegiate Programming Contest | 15 / 380 | 8 / 13 | [Gold Medal](certificates/ZJCPC-18.jpg "View award certificate") |
 
 </details>
 
@@ -56,11 +56,11 @@ Yixiong Gao, [Zhangkai Zhao](https://zigzagk.top/), and Bo Fang.
 
 | Date | Contest | Rank | Solved | Award |
 | --- | --- | ---: | ---: | --- |
-| 18 Jul 2021 | 45th ICPC Asia Shenyang Regional | 28 / 269 | 6 / 13 | Silver Medal |
-| 7 Nov 2021 | 7th CCPC Guilin Regional | 40 / 239 | 6 / 12 | Silver Medal |
-| 21 Nov 2021 | 46th ICPC Asia Shenyang Regional | 44 / 575 | 7 / 13 | Silver Medal |
-| 16 Apr 2022 | 19th Zhejiang Provincial Collegiate Programming Contest | 4 / 435 | 9 / 13 | Gold Medal |
-| 17 Apr 2022 | 46th ICPC Asia Kunming Regional | 103 / 753 | 3 / 13 | Silver Medal |
+| 18 Jul 2021 | 45th ICPC Asia Shenyang Regional | 28 / 269 | 6 / 13 | [Silver Medal](certificates/icpc-45-shenyang.pdf "View award certificate") |
+| 7 Nov 2021 | 7th CCPC Guilin Regional | 40 / 239 | 6 / 12 | [Silver Medal](certificates/ccpc-7-guilin.jpg "View award certificate") |
+| 21 Nov 2021 | 46th ICPC Asia Shenyang Regional | 44 / 575 | 7 / 13 | [Silver Medal](certificates/icpc-46-shenyang.pdf "View award certificate") |
+| 16 Apr 2022 | 19th Zhejiang Provincial Collegiate Programming Contest | 4 / 435 | 9 / 13 | [Gold Medal](certificates/ZJCPC-19.jpeg "View award certificate") |
+| 17 Apr 2022 | 46th ICPC Asia Kunming Regional | 103 / 753 | 3 / 13 | [Silver Medal](certificates/icpc-46-kunming.pdf "View award certificate") |
 
 </details>
 
@@ -78,15 +78,15 @@ Yixiong Gao, [Zhangkai Zhao](https://zigzagk.top/), and Hanfeng Chai.
 | --- | --- | ---: | ---: | --- |
 | 11 Sep 2022 | 2022 CCPC Qualification Round | 17 | 8 / 13 | - |
 | 17 Sep 2022 | 2022 - 2023 ICPC Asia EC Regionals Online (I) | 25 | 9 / 12 | - |
-| 6 Nov 2022 | 2022 CCPC Weihai Site | 12 | 8 / 13 | Gold |
-| 13 Nov 2022 | 2022 CCPC Guangzhou Site | 12 | 7 / 13 | Gold |
-| 20 Nov 2022 | 2022 - 2023 ICPC Asia Hefei Regional | 6 | 10 / 13 | Gold |
-| 18 Dec 2022 | 2022 - 2023 ICPC Asia Nanjing Regional | 13 | 7 / 13 | Gold |
+| 6 Nov 2022 | 2022 CCPC Weihai Site | 12 | 8 / 13 | [Gold](certificates/ccpc-8-weihai.jpg "View award certificate") |
+| 13 Nov 2022 | 2022 CCPC Guangzhou Site | 12 | 7 / 13 | [Gold](certificates/ccpc-8-guangzhou.jpg "View award certificate") |
+| 20 Nov 2022 | 2022 - 2023 ICPC Asia Hefei Regional | 6 | 10 / 13 | [Gold](certificates/icpc-47-hefei.pdf "View award certificate") |
+| 18 Dec 2022 | 2022 - 2023 ICPC Asia Nanjing Regional | 13 | 7 / 13 | [Gold](certificates/icpc-47-nanjing.pdf "View award certificate") |
 | 6 Feb 2023 | ICPC Training Camp powered by Huawei. Day 1 | 36 | 5 / 12 | - |
 | 7 Feb 2023 | ICPC Training Camp powered by Huawei. Day 2 | 15 | 7 / 11 | - |
-| 25 Mar 2023 | 2022 - 2023 ICPC Asia East Continent Final | 49 | 6 / 13 | Silver |
-| 15 Apr 2023 | 2023 Zhejiang Provincial CPC | 2 | 10 / 13 | Gold |
-| 13 Apr 2024 | 2024 Zhejiang Provincial CPC (as 杭电3队) | 4 | 8 / 13 | Gold |
+| 25 Mar 2023 | 2022 - 2023 ICPC Asia East Continent Final | 49 | 6 / 13 | [Silver](certificates/icpc-47-ecfinal.pdf "View award certificate") |
+| 15 Apr 2023 | 2023 Zhejiang Provincial CPC | 2 | 10 / 13 | [Gold](certificates/ZJCPC-20.pdf "View award certificate") |
+| 13 Apr 2024 | 2024 Zhejiang Provincial CPC (as 杭电3队) | 4 | 8 / 13 | [Gold](certificates/ZJCPC-21.pdf "View award certificate") |
 
 </details>
 
@@ -161,15 +161,15 @@ The Team column shows who competed in each contest.
 | Date | Contest | Team | Rank | Solved | Award |
 | --- | --- | --- | ---: | ---: | --- |
 | 23 Sep 2023 | ICPC EC-Online II | G, YU, YA | 71 / 2339 | 7 / 13 | - |
-| 28 Oct 2023 | IEEEXtreme 17.0 | G, YU, Z | 11 / 4231 | 19 / 26 | Hong Kong Championship |
-| 5 Nov 2023 | CCPC Harbin Onsite | G, YU, Z | 14 / 240 | 6 / 13 | Gold Medal |
-| 12 Nov 2023 | CCPC Shenzhen Onsite | G, YU, Z | 85 / 240 | 4 / 13 | Bronze Medal |
+| 28 Oct 2023 | IEEEXtreme 17.0 | G, YU, Z | 11 / 4231 | 19 / 26 | [Hong Kong Championship](certificates/IEEEXTREME17.0.pdf "View award certificate") |
+| 5 Nov 2023 | CCPC Harbin Onsite | G, YU, Z | 14 / 240 | 6 / 13 | [Gold Medal](certificates/ccpc-9-harbin.jpg "View award certificate") |
+| 12 Nov 2023 | CCPC Shenzhen Onsite | G, YU, Z | 85 / 240 | 4 / 13 | [Bronze Medal](certificates/ccpc-9-shenzhen.jpg "View award certificate") |
 | 19 Nov 2023 | ICPC Macau Regional (Observer) | G, YU | 17 / 77 | 5 / 11 | Quickest Solver (E, J) |
-| 3 Dec 2023 | ICPC Jinan Regional | G, YU, H | 45 / 334 | 7 / 13 | Silver Medal |
-| 10 Dec 2023 | ICPC Hangzhou Regional | G, YU, YA | 20 / 442 | 6 / 13 | Gold Medal |
-| 13 Jan 2024 | ICPC EC-Final | G, YU, YA | 47 / 280 | 6 / 13 | Silver Medal |
-| 31 Mar 2024 | 9th CCPC Final | G, YU, Z | 81 / 127 | 3 / 13 | — |
-| 8 Jun 2024 | ACM-HK Programming Contest 2024 | G, YU, Z | 2 / 17 | 6 / 7 | 2nd Place |
+| 3 Dec 2023 | ICPC Jinan Regional | G, YU, H | 45 / 334 | 7 / 13 | [Silver Medal](certificates/icpc-48-jinan.pdf#page=2 "View award certificate") |
+| 10 Dec 2023 | ICPC Hangzhou Regional | G, YU, YA | 20 / 442 | 6 / 13 | [Gold Medal](certificates/icpc-48-hangzhou.pdf "View award certificate") |
+| 13 Jan 2024 | ICPC EC-Final | G, YU, YA | 47 / 280 | 6 / 13 | [Silver Medal](certificates/icpc-48-ecfinal.pdf "View award certificate") |
+| 31 Mar 2024 | 9th CCPC Final | G, YU, Z | 81 / 127 | 3 / 13 | [Honorable Mention](certificates/ccpc-9-final.jpg "View award certificate") |
+| 8 Jun 2024 | ACM-HK Programming Contest 2024 | G, YU, Z | 2 / 17 | 6 / 7 | [2nd Place](certificates/acmhk-2024.pdf "View award certificate") |
 
 </details>
 
@@ -217,7 +217,7 @@ This is a special team consisting of me and my beloved.
 
 | Date | Contest | Rank | Solved | Award |
 | --- | --- | ---: | ---: | --- |
-| 2 May 2024 | 2023-2024 ICPC Asia Wuhan Invitational Contest | 6 / 220 | 8 / 13 | Gold Medal |
+| 2 May 2024 | 2023-2024 ICPC Asia Wuhan Invitational Contest | 6 / 220 | 8 / 13 | [Gold Medal](certificates/icpc-48-wuhan-invitational.pdf "View award certificate") |
 
 </details>
 
@@ -247,11 +247,11 @@ Yixiong Gao, Shangkun Zheng, and Yachao Yan.
 | Date | Contest | Rank | Solved | Award |
 | --- | --- | ---: | ---: | --- |
 | 15 Sep 2024 | ICPC EC-Online I | 188 / 2323 | 5 / 13 | — |
-| 26 Oct 2024 | IEEEXtreme 18.0 | 13 / 5801 | 19 / 28 | HK Championship |
-| 10 Nov 2024 | 2024 ICPC Asia Hangzhou Regional | 36 / 366 | 6 / 13 | Gold Medal |
-| 24 Nov 2024 | 2024 ICPC Asia Shenyang Regional | 70 / 300 | 5 / 13 | Silver Medal |
+| 26 Oct 2024 | IEEEXtreme 18.0 | 13 / 5801 | 19 / 28 | [HK Championship](certificates/IEEEXTREME18.0.pdf "View award certificate") |
+| 10 Nov 2024 | 2024 ICPC Asia Hangzhou Regional | 36 / 366 | 6 / 13 | [Gold Medal](certificates/icpc-49-hangzhou.pdf "View award certificate") |
+| 24 Nov 2024 | 2024 ICPC Asia Shenyang Regional | 70 / 300 | 5 / 13 | [Silver Medal](certificates/icpc-49-shenyang.pdf "View award certificate") |
 | 22 Dec 2024 | 2024 ICPC Asia Hong Kong Regional (Observer) | 24 / 174 | 4 / 13 | — |
-| 28 Dec 2024 | 2024 ICPC Asia East Continent Final | 35 / 280 | 5 / 12 | Silver Medal |
+| 28 Dec 2024 | 2024 ICPC Asia East Continent Final | 35 / 280 | 5 / 12 | [Silver Medal](certificates/icpc-49-ecfinal.pdf "View award certificate") |
 
 </details>
 
@@ -346,6 +346,7 @@ Yixiong Gao, Yaoyu Pan, and Xiao Yang.
 - *Oct. 2024*, [Hong Kong Championship in the IEEEXtreme 18.0 Programming Competition](certificates/IEEEXTREME18.0.pdf "View award certificate")
 - *Oct. 2024*, [Gold in the 2024 CCF Collegiate Computer Systems & Programming Contest (CCSP)](certificates/ccsp-24.pdf "View award certificate")
 - *Jun. 2024*, [2nd Place in the ACM-HK Programming Contest 2024](certificates/acmhk-2024.pdf "View award certificate")
+- *Apr. 2024*, [Gold in the 21st Zhejiang Provincial Collegiate Programming Contest (ZJCPC 2024)](certificates/ZJCPC-21.pdf "View award certificate")
 - *Oct. 2023*, [Hong Kong Championship in the IEEEXtreme 17.0 Programming Competition](certificates/IEEEXTREME17.0.pdf "View award certificate")
 - *Apr. 2023*, [Gold in the 20th Zhejiang Provincial Collegiate Programming Contest (ZJCPC 2023)](certificates/ZJCPC-20.pdf "View award certificate")
 - *Apr. 2022*, [Gold in the 19th Zhejiang Provincial Collegiate Programming Contest (ZJCPC 2022)](certificates/ZJCPC-19.jpeg "View award certificate")
