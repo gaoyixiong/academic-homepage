@@ -127,21 +127,21 @@ Yixiong Gao, [Zhangkai Zhao](https://zigzagk.top/), and Hanfeng Chai.
 | --- | --- | ---: | ---: | ---: |
 | 23 Jul 2022 | 2022 Nowcoder Multi-University Training Contest 2 | 40 | 9 / 12 | 10 / 12 |
 | 25 Jul 2022 | 2022 Nowcoder Multi-University Training Contest 3 | 16 | 6 / 10 | 8 / 10 |
-| 26 Jul 2022 | 3rd Round of HDU Multi-University Training (2022) | 45 | 7 / 12 | 9 / 12 |
-| 28 Jul 2022 | 4th Round of HDU Multi-University Training (2022) | 79 | 8 / 11 | 8 / 11 |
+| 26 Jul 2022 | 2022 HDU Multi-University Training Contest 3 | 45 | 7 / 12 | 9 / 12 |
+| 28 Jul 2022 | 2022 HDU Multi-University Training Contest 4 | 79 | 8 / 11 | 8 / 11 |
 | 30 Jul 2022 | 2022 Nowcoder Multi-University Training Contest 4 | 16 | 10 / 14 | 11 / 14 |
 | 1 Aug 2022 | 2022 Nowcoder Multi-University Training Contest 5 | - | 9 / 11 | 10 / 11 |
-| 2 Aug 2022 | 5th Round of HDU Multi-University Training (2022) | 81 | 6 / 12 | 7 / 12 |
-| 4 Aug 2022 | 6th Round of HDU Multi-University Training (2022) | 73 | 7 / 12 | 7 / 12 |
+| 2 Aug 2022 | 2022 HDU Multi-University Training Contest 5 | 81 | 6 / 12 | 7 / 12 |
+| 4 Aug 2022 | 2022 HDU Multi-University Training Contest 6 | 73 | 7 / 12 | 7 / 12 |
 | 6 Aug 2022 | 2022 Nowcoder Multi-University Training Contest 6 | 65 | 6 / 13 | 8 / 13 |
 | 8 Aug 2022 | 2022 Nowcoder Multi-University Training Contest 7 | 11 | 7 / 12 | 8 / 12 |
-| 9 Aug 2022 | 7th Round of HDU Multi-University Training (2022) | 79 | 6 / 11 | 9 / 11 |
-| 11 Aug 2022 | 8th Round of HDU Multi-University Training (2022) | 29 | 9 / 13 | 9 / 13 |
+| 9 Aug 2022 | 2022 HDU Multi-University Training Contest 7 | 79 | 6 / 11 | 9 / 11 |
+| 11 Aug 2022 | 2022 HDU Multi-University Training Contest 8 | 29 | 9 / 13 | 9 / 13 |
 | 13 Aug 2022 | 2022 Nowcoder Multi-University Training Contest 8 | 28 | 3 / 12 | 4 / 12 |
 | 15 Aug 2022 | 2022 Nowcoder Multi-University Training Contest 9 | 24 | 8 / 11 | 8 / 11 |
-| 16 Aug 2022 | 9th Round of HDU Multi-University Training (2022) | 60 | 6 / 11 | 6 / 11 |
+| 16 Aug 2022 | 2022 HDU Multi-University Training Contest 9 | 60 | 6 / 11 | 6 / 11 |
 | 17 Aug 2022 | 2022 Nowcoder Multi-University Training Contest – Extra Round | 29 | 6 / 13 | 6 / 13 |
-| 18 Aug 2022 | 10th Round of HDU Multi-University Training (2022) | 14 | 10 / 12 | 10 / 12 |
+| 18 Aug 2022 | 2022 HDU Multi-University Training Contest 10 | 14 | 10 / 12 | 10 / 12 |
 | 20 Aug 2022 | 2022 Nowcoder Multi-University Training Contest 10 | 37 | 5 / 11 | 5 / 11 |
 
 </details>
