@@ -10,7 +10,7 @@
       {{ if and (eq $.id "news") (gt (len $items) 3) }}
         {{ $.page.RenderString $options (delimit (first 3 $items) "\n- ") }}
         <details class="news-more">
-          <summary><span>Read more</span><span>Show less</span></summary>
+          <summary><span>Show more</span><span>Show less</span></summary>
           {{ $.page.RenderString $options (printf "- %s" (delimit (after 3 $items) "\n- ")) }}
         </details>
       {{ else }}

@@ -307,11 +307,28 @@
 }
 
 .news-more > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
   width: fit-content;
   margin-top: 0.5rem;
   padding-block: 0.25rem;
   color: var(--link-ink);
   cursor: pointer;
+}
+
+.news-more > summary::-webkit-details-marker {
+  display: none;
+}
+
+.news-more > summary::before {
+  content: "";
+  border-inline: 0.3em solid transparent;
+  border-top: 0.4em solid currentColor;
+}
+
+.news-more[open] > summary::before {
+  transform: rotate(180deg);
 }
 
 .news-more > summary:hover {

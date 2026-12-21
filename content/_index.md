@@ -23,6 +23,7 @@ sections:
         - **November 2026:** I received the 2025/26 Student Outstanding Service Award from the College of Computing at CityUHK for my contributions to competitive programming community.
         - **August 2026:** I co-hosted [OCPC Summer 2026 – Hong Kong](https://ocpc.camp/2026s/hk/) at CityUHK from August 8 to 16.
         - **May 2026:** Eva and I got married in Hong Kong! ([Wedding photo](/news/wedding.jpg))
+        - **July 2025:** I am visiting the [ZJU Theory Group](https://algo-door.com/) from July to December 2025, advised by [Prof. Lin Chen](https://person.zju.edu.cn/en/linchen).
         - **September 2024:** Our paper "Revisit the Scheduling Problem with Calibrations" has been accepted to ISAAC 2024.
       publications_title: Publications
       manuscripts_title: Manuscripts
