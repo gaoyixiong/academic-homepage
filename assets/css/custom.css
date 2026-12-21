@@ -105,6 +105,7 @@
 
 .home-biography a:focus-visible,
 .home-research a:focus-visible,
+.news-more > summary:focus-visible,
 .research-entry-abstract > summary:focus-visible,
 .not-found a:focus-visible {
   outline: 2px solid var(--link-ink);
@@ -297,6 +298,29 @@
 
 .home-section-text li + li {
   margin-top: 0.5rem;
+}
+
+.news-more[open] {
+  display: flex;
+  flex-direction: column-reverse;
+  margin-top: 0.5rem;
+}
+
+.news-more > summary {
+  width: fit-content;
+  margin-top: 0.5rem;
+  padding-block: 0.25rem;
+  color: var(--link-ink);
+  cursor: pointer;
+}
+
+.news-more > summary:hover {
+  color: var(--link-hover);
+}
+
+.news-more[open] > summary span:first-child,
+.news-more:not([open]) > summary span:last-child {
+  display: none;
 }
 
 .research-entry-stack {
