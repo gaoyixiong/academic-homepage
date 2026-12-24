@@ -27,8 +27,9 @@ This is a list of the contests where I’ve served as chief judge, followed by s
 
 ### Training Camps
 
-- *Aug. 2026*, [OCPC 2026 Summer, Day 5: Colin and His Friends’ Contest 2](https://ocpc.camp/2026s/)
-- *Jan. 2026*, [OCPC 2026 Winter, Day 5: Colin and His Friends Contest](https://codeforces.com/gym/106688)
+- *Jan. 2027*, OCPC 2027 Winter, Day 1: Colin and His Friends' Contest 3
+- *Aug. 2026*, [OCPC 2026 Summer, Day 5: Colin and His Friends' Contest 2](https://ocpc.camp/2026s/)
+- *Jan. 2026*, [OCPC 2026 Winter, Day 5: Colin and His Friends' Contest](https://codeforces.com/gym/106688)
 - *Jul. 2024*, [2024 Hangzhou Dianzi University Multi-University Training Contest, Round 3](https://acm.hdu.edu.cn/search.php?field=problem&key=2024%A1%B0%B6%A4%B0%D2%B1%E0%B3%CC%A1%B1%D6%D0%B9%FA%B4%F3%D1%A7%C9%FA%CB%E3%B7%A8%C9%E8%BC%C6%B3%AC%BC%B6%C1%AA%C8%FC%A3%A83%A3%A9&source=1&searchmode=source)
 - *Aug. 2023*, [2023 Hangzhou Dianzi University Multi-University Training Contest, Round 5](https://acm.hdu.edu.cn/search.php?field=problem&key=2023%A1%B0%B6%A4%B0%D2%B1%E0%B3%CC%A1%B1%D6%D0%B9%FA%B4%F3%D1%A7%C9%FA%CB%E3%B7%A8%C9%E8%BC%C6%B3%AC%BC%B6%C1%AA%C8%FC%A3%A85%A3%A9&source=1&searchmode=source)
 
@@ -45,13 +46,13 @@ You can browse almost all the problems I’ve set on [QOJ](https://qoj.ac/user/p
 
 | Index | Problem | Difficulty | Contest |
 | --- | --- | --- | --- |
-| 1 | [Love Choice](https://qoj.ac/problem/20282) | {{< stars 2.5 >}} | [The 6th Guangxi Collegiate Programming Contest](https://qoj.ac/contest/4119)<br>[OCPC 2026 Winter, Colin and His Friends Contest](https://codeforces.com/gym/106688) |
-| 2 | [String](https://qoj.ac/problem/8073) | {{< stars 3 >}} | [2023 ICPC Asia East Continent Online Contest (I)](https://qoj.ac/contest/1485) |
+| 1 | [Love Choice](https://qoj.ac/problem/20282) | {{< stars 2.5 >}} | [The 6th Guangxi Collegiate Programming Contest](https://qoj.ac/contest/4119)<br>[OCPC 2026 Winter, Colin and His Friends' Contest](https://codeforces.com/gym/106688) |
+| 2 | [String](https://qoj.ac/problem/8073) | {{< stars 3.5 >}} | [2023 ICPC Asia East Continent Online Contest (I)](https://qoj.ac/contest/1485) |
 | 3 | [502 Bad Gateway](https://qoj.ac/problem/9381) | {{< stars 1.5 >}} | [2024 ICPC Asia East Continent Online Contest (II)](https://qoj.ac/contest/1799) |
-| 4 | [EPS.AC](https://qoj.ac/problem/20719) | {{< stars 1 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128)<br>[5th Universal Cup, Stage 2: Grand Prix of EPS](https://qoj.ac/contest/4207)|
-| 5 | [Growing Prefix Span](https://qoj.ac/problem/20721) | {{< stars 5 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128)<br>[5th Universal Cup, Stage 2: Grand Prix of EPS](https://qoj.ac/contest/4207) |
-| 6 | [Hidden Permutation](https://qoj.ac/problem/20722) |{{< stars 0.5 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128) |
-| 7 | [Guess the Graph](https://qoj.ac/problem/22880) | {{< stars 2.5 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
+| 4 | [EPS.AC](https://qoj.ac/problem/20719) | {{< stars 1 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128)<br>[The 5th Universal Cup, Stage 2: Grand Prix of EPS](https://qoj.ac/contest/4207) |
+| 5 | [Growing Prefix Span](https://qoj.ac/problem/20721) | {{< stars 5 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128)<br>[The 5th Universal Cup, Stage 2: Grand Prix of EPS](https://qoj.ac/contest/4207)<br>[The 5th Universal Cup Stage Ω: Atlantis](https://qoj.ac/contest/5607) |
+| 6 | [Hidden Permutation](https://qoj.ac/problem/20722) |{{< stars 1 >}} | [The 12th CCPC Online Contest](https://qoj.ac/contest/4128) |
+| 7 | [Guess the Graph](https://qoj.ac/problem/22880) | {{< stars 3 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
 | 8 | [Subset Sums](https://qoj.ac/problem/22881) | {{< stars 2 >}} | [4th Universal Cup Semifinals](https://contest.ucup.ac/contest/4576) |
 
 <!-- Candidate rows. Add the next index and a star rating when moving a row into the table.
