@@ -548,6 +548,15 @@
   .research-entry-title {
     font-size: 1.14rem;
     letter-spacing: -0.02em;
+    -webkit-text-stroke-width: 0.2px;
+  }
+
+  .research-entry-summary p:first-child {
+    font-size: 1.05rem;
+  }
+
+  .research-entry-summary p:first-child strong {
+    -webkit-text-stroke-width: 0;
   }
 
   .research-entry-date-mobile {
