@@ -535,7 +535,7 @@
 @media (min-width: 768px) {
   .research-entry {
     display: grid;
-    grid-template-columns: 7.25rem minmax(0, 1fr);
+    grid-template-columns: 5.75rem minmax(0, 1fr);
     column-gap: 1.5rem;
     align-items: start;
   }
@@ -546,13 +546,8 @@
   }
 
   .research-entry-title {
-    font-size: 1.14rem;
     letter-spacing: -0.02em;
     -webkit-text-stroke-width: 0.2px;
-  }
-
-  .research-entry-summary p:first-child {
-    font-size: 1.05rem;
   }
 
   .research-entry-summary p:first-child strong {

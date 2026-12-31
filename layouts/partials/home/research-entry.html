@@ -1,5 +1,6 @@
 {{/* A homepage-only research entry. The entry itself never links to a detail page. */}}
 {{ $item := . }}
+{{ $monthYear := time.Format "Jan 2006" $item.Date }}
 {{ $summary := $item.Params.summary | default $item.Params.description | default "" }}
 
 <article class="research-entry">
@@ -7,7 +8,7 @@
     <time
       class="research-entry-date research-entry-date-mobile"
       datetime="{{ time.Format "2006-01-02" $item.Date }}">
-      {{ time.Format (site.Params.locale.date_format | default ":date_long") $item.Date }}
+      {{ $monthYear }}
     </time>
 
     <h3 class="research-entry-title">
@@ -63,6 +64,6 @@
   <time
     class="research-entry-date research-entry-date-desktop"
     datetime="{{ time.Format "2006-01-02" $item.Date }}">
-    {{ time.Format (site.Params.locale.date_format | default ":date_long") $item.Date }}
+    {{ $monthYear }}
   </time>
 </article>
