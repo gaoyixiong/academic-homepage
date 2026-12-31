@@ -358,6 +358,10 @@
   line-height: 1.5;
 }
 
+#manuscripts .research-entry-summary :is(strong, a) {
+  white-space: nowrap;
+}
+
 .research-entry-title-link,
 .research-entry-summary a {
   font-weight: 500;
@@ -539,6 +543,11 @@
   .research-entry-card {
     grid-column: 2;
     grid-row: 1;
+  }
+
+  .research-entry-title {
+    font-size: 1.14rem;
+    letter-spacing: -0.02em;
   }
 
   .research-entry-date-mobile {
