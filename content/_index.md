@@ -19,6 +19,7 @@ sections:
     content:
       news_title: News
       news: |
+        - **January 2027:** I co-hosted [OCPC Winter 2027 – Hong Kong](https://ocpc.camp/2027w/hk/) at CityUHK from January 2 to 8.
         - **December 2026:** Our paper "Fair Allocation Using Comparison Oracles" has been accepted to AAAI 2027 (Oral).
         - **November 2026:** I received the 2025/26 Student Outstanding Service Award from the College of Computing at CityUHK for my contributions to competitive programming community.
         - **August 2026:** I co-hosted [OCPC Summer 2026 – Hong Kong](https://ocpc.camp/2026s/hk/) at CityUHK from August 8 to 16.
